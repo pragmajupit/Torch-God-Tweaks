@@ -13,4 +13,7 @@ Reverse Torch Swap:
 Convert Torches Upon Hardmode:
 * Toggle if any torch that is near evil blocks will get converted to the corresponding evil torch when hardmode is first entered
 
+Prevent Torch God Spawn:
+* Toggle if Torch God should never spawn (its regular condition is 'more than 100 torches nearby while underground')
+
 Check the config for more details (all options are enabled by default).
